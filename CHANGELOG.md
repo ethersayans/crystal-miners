@@ -3,3 +3,4 @@
 - 2026-04-11: bump dependency versions
 - 2026-04-11: add security notes
 - 2026-04-11: update license headers
+- 2026-04-12: refactor contract for gas efficiency
