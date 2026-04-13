@@ -5,3 +5,4 @@
 - 2026-04-11: update license headers
 - 2026-04-12: refactor contract for gas efficiency
 - 2026-04-12: clean up unused imports
+- 2026-04-13: configure hardhat network
