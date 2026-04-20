@@ -7,3 +7,4 @@
 - 2026-04-12: clean up unused imports
 - 2026-04-13: configure hardhat network
 - 2026-04-14: update README with setup instructions
+- 2026-04-20: add initial project scaffold
