@@ -10,3 +10,4 @@
 - 2026-04-20: add initial project scaffold
 - 2026-04-20: add opensea metadata fields
 - 2026-04-22: add security notes
+- 2026-04-22: optimize tokenURI loop
